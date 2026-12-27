@@ -1,0 +1,4 @@
+# Orbis app-ads.txt for Google AdMob verification
+# Replace pub-0000000000000000 with your real Google AdMob Publisher ID before launch
+# (found in AdMob -> Settings -> Account Information -> Publisher ID).
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
